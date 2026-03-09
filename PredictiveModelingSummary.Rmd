@@ -1,0 +1,22 @@
+---
+title: "PredictiveModelingSummary"
+output: html_document
+date: "2026-03-06"
+---
+Over the past eight weeks, I developed foundational skills in data science, 
+beginning with setting up RStudio, loading and exploring data, and creating 
+RMarkdown notebooks, while also understanding the stages of a data science 
+project and distinguishing between supervised and unsupervised learning. 
+I explored data using summary statistics and visualizations and addressed data 
+quality issues by performing transformations and rescaling. I applied linear 
+regression in R to interpret model results, compute RSE, R², and p-values, and 
+conducted basic hypothesis testing. I recognized when linear regression was 
+inappropriate for qualitative responses and built logistic regression models to 
+evaluate classifier performance. I compared the assumptions of simple linear 
+regression with generalized linear models and fitted Poisson and Gamma 
+regressions using offsets and weights. I applied decision tree, bagging, and 
+random forest models to solve business problems and determined the importance 
+of predictors. I performed k-means clustering, selected the optimal number of 
+clusters, and visualized the results, while also strengthening professional 
+communication skills through creating presentation slides and setting up Git 
+and GitHub for version control.
